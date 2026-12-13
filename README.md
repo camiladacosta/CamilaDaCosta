@@ -9,7 +9,7 @@
 
 <div align="center">
     
- 🔭 I’m BackEnd Developer
+ 🔭 I’m Fullstack Developer
  
 </div>
  
@@ -26,8 +26,8 @@
 <h2 align="center">⚒️ Languages - Frameworks - Tools ⚒️</h2>
 <br/>
 <div align="center">
-    <img src="https://skillicons.dev/icons?i=php,laravel,java,spring,javascript,html,css,bootstrap,vscode,github,git" /><br>
-    <img src="https://skillicons.dev/icons?i=docker,mysql,postgresql,postman,jquery,vuejs,linux" /><br>
+    <img src="https://skillicons.dev/icons?i=python,fastapi,php,laravel,react,javascript,html,css,tailwind,vscode,java,spring,github,git" /><br>
+    <img src="https://skillicons.dev/icons?i=docker,mysql,postgresql,jquery,vuejs,linux" /><br>
 </div>
 
 <br>
